@@ -18,6 +18,7 @@ const services = [
     description: 'Audited, gas-optimized smart contracts for DeFi, NFTs, DAOs, staking, and custom protocol logic.',
     accentColor: 'violet',
   },
+
   {
     icon: Layers,
     title: 'DApp Development',

@@ -1,14 +1,19 @@
+import HeroSection from '@/components/HeroSection';
+import StatsBar from '@/components/StatsBar';
+import HomeServicesSection from '@/components/HomeServicesSection';
+import HomeProjectsSection from '@/components/HomeProjectsSection';
+import AboutSnapshot from '@/components/AboutSnapshot';
+import CTASection from '@/components/CTASection';
+
 export default function Home() {
   return (
-    <div
-      style={{
-        maxWidth: 1280,
-        margin: '0 auto',
-        padding: '2rem',
-        textAlign: 'center',
-      }}
-    >
-      Start prompting.
-    </div>
+    <>
+      <HeroSection />
+      <StatsBar />
+      <HomeServicesSection />
+      <HomeProjectsSection />
+      <AboutSnapshot />
+      <CTASection />
+    </>
   );
 }

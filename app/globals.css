@@ -43,7 +43,7 @@
 
 @layer utilities {
   .gradient-text {
-    @apply bg-gradient-to-r from-blue-400 to-violet-400 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-blue-400 to-sky-400 bg-clip-text text-transparent;
   }
   .card-glass {
     background: rgba(255, 255, 255, 0.04);

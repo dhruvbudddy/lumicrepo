@@ -12,24 +12,24 @@ interface CTASectionProps {
 }
 
 export default function CTASection({
-  headline = 'Have an Idea? Let\'s Turn It Into Reality.',
+  headline = "Have an Idea? Let's Turn It Into Reality.",
   subtext = 'Partner with Luminic Labs to build your blockchain vision. From concept to mainnet deployment.',
   buttonText = 'Get in Touch',
   buttonHref = '/contact',
 }: CTASectionProps) {
   return (
-    <section className="relative py-24 overflow-hidden">
+    <section className="relative py-28 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-600/5 to-violet-600/5" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-600/5 to-transparent" />
         <motion.div
-          animate={{ scale: [1, 1.1, 1], opacity: [0.15, 0.25, 0.15] }}
-          transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-blue-600/10 blur-[100px]"
+          animate={{ scale: [1, 1.12, 1], opacity: [0.12, 0.22, 0.12] }}
+          transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' }}
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[560px] h-[560px] rounded-full bg-blue-600/10 blur-[110px]"
         />
         <motion.div
-          animate={{ scale: [1.1, 1, 1.1], opacity: [0.1, 0.2, 0.1] }}
-          transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] rounded-full bg-violet-600/8 blur-[120px]"
+          animate={{ scale: [1.12, 1, 1.12], opacity: [0.08, 0.16, 0.08] }}
+          transition={{ duration: 9, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[420px] rounded-full bg-sky-500/7 blur-[130px]"
         />
       </div>
 
@@ -50,7 +50,7 @@ export default function CTASection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4"
+          className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-5"
         >
           {headline}
         </motion.h2>
@@ -60,7 +60,7 @@ export default function CTASection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-gray-400 text-lg mb-8 max-w-xl mx-auto"
+          className="text-gray-400 text-lg mb-9 max-w-xl mx-auto leading-relaxed"
         >
           {subtext}
         </motion.p>
@@ -70,15 +70,20 @@ export default function CTASection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <Link
             href={buttonHref}
-            className="btn-gradient inline-flex items-center gap-2 text-base px-8 py-4"
+            className="group inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-sky-400 text-white font-semibold text-base px-9 py-4 rounded-xl transition-all duration-300 shadow-lg shadow-blue-600/30 hover:shadow-blue-500/45 hover:scale-[1.02]"
           >
-            <span className="flex items-center gap-2">
-              {buttonText}
-              <ArrowRight className="w-4 h-4" />
-            </span>
+            {buttonText}
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+          </Link>
+          <Link
+            href="/services"
+            className="inline-flex items-center gap-2 text-base font-semibold px-9 py-4 rounded-xl border border-white/15 text-gray-200 hover:text-white hover:bg-white/7 hover:border-blue-500/40 transition-all duration-300 backdrop-blur-sm"
+          >
+            View Our Services
           </Link>
         </motion.div>
       </div>
